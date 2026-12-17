@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedmohamed2009-lab.github.io/Carry-Chic/sitemap.xml
